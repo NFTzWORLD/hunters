@@ -1,0 +1,41 @@
+{
+  "name": "NFTzWORLD HUNTERS #8 — COLD · ICE",
+  "description": "Patience below zero. 3D cat eyes hunt in the dark. Click the glass. A killer mouse mouth slams like a shark. Emotion Cold. Color Ice. Robinhood 4663.",
+  "image": "https://nftzworld.github.io/hunters/8.jpg",
+  "animation_url": "https://nftzworld.github.io/hunters/play-8.html",
+  "external_url": "https://opensea.io/NFTzWORLD",
+  "attributes": [
+    {
+      "trait_type": "Emotion",
+      "value": "Cold"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Ice"
+    },
+    {
+      "trait_type": "Shape",
+      "value": "Slit"
+    },
+    {
+      "trait_type": "Size",
+      "value": "Large"
+    },
+    {
+      "trait_type": "Set",
+      "value": "Pair"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Hunter"
+    },
+    {
+      "trait_type": "Shop",
+      "value": "NFTzWORLD"
+    },
+    {
+      "trait_type": "Media",
+      "value": "HTML animation_url"
+    }
+  ]
+}

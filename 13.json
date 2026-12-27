@@ -1,0 +1,41 @@
+{
+  "name": "NFTzWORLD HUNTERS #13 — THE HUNTER · GOLD",
+  "description": "The Hunter. Gold slits in the dark. 3D cat eyes hunt in the dark. Click the glass. A killer mouse mouth slams like a shark. Emotion Hunt. Color Gold. Robinhood 4663.",
+  "image": "https://nftzworld.github.io/hunters/13.jpg",
+  "animation_url": "https://nftzworld.github.io/hunters/play-13.html",
+  "external_url": "https://opensea.io/NFTzWORLD",
+  "attributes": [
+    {
+      "trait_type": "Emotion",
+      "value": "Hunt"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Shape",
+      "value": "Slit"
+    },
+    {
+      "trait_type": "Size",
+      "value": "Mixed"
+    },
+    {
+      "trait_type": "Set",
+      "value": "Many"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Hunter"
+    },
+    {
+      "trait_type": "Shop",
+      "value": "NFTzWORLD"
+    },
+    {
+      "trait_type": "Media",
+      "value": "HTML animation_url"
+    }
+  ]
+}

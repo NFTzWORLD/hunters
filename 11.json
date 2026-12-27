@@ -1,0 +1,41 @@
+{
+  "name": "NFTzWORLD HUNTERS #11 — HUNGER · BLOOD",
+  "description": "Days without a mouse. 3D cat eyes hunt in the dark. Click the glass. A killer mouse mouth slams like a shark. Emotion Hunger. Color Blood. Robinhood 4663.",
+  "image": "https://nftzworld.github.io/hunters/11.jpg",
+  "animation_url": "https://nftzworld.github.io/hunters/play-11.html",
+  "external_url": "https://opensea.io/NFTzWORLD",
+  "attributes": [
+    {
+      "trait_type": "Emotion",
+      "value": "Hunger"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Blood"
+    },
+    {
+      "trait_type": "Shape",
+      "value": "Slit"
+    },
+    {
+      "trait_type": "Size",
+      "value": "Large"
+    },
+    {
+      "trait_type": "Set",
+      "value": "Pair"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Hunter"
+    },
+    {
+      "trait_type": "Shop",
+      "value": "NFTzWORLD"
+    },
+    {
+      "trait_type": "Media",
+      "value": "HTML animation_url"
+    }
+  ]
+}

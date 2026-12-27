@@ -1,0 +1,41 @@
+{
+  "name": "NFTzWORLD HUNTERS #5 — NIGHT · WHITE",
+  "description": "Night vision. You glow. 3D cat eyes hunt in the dark. Click the glass. A killer mouse mouth slams like a shark. Emotion Night. Color White. Robinhood 4663.",
+  "image": "https://nftzworld.github.io/hunters/5.jpg",
+  "animation_url": "https://nftzworld.github.io/hunters/play-5.html",
+  "external_url": "https://opensea.io/NFTzWORLD",
+  "attributes": [
+    {
+      "trait_type": "Emotion",
+      "value": "Night"
+    },
+    {
+      "trait_type": "Color",
+      "value": "White"
+    },
+    {
+      "trait_type": "Shape",
+      "value": "Slit"
+    },
+    {
+      "trait_type": "Size",
+      "value": "Giant"
+    },
+    {
+      "trait_type": "Set",
+      "value": "Pair"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Hunter"
+    },
+    {
+      "trait_type": "Shop",
+      "value": "NFTzWORLD"
+    },
+    {
+      "trait_type": "Media",
+      "value": "HTML animation_url"
+    }
+  ]
+}
